@@ -27,3 +27,7 @@
 4. (다른 결과가 필요하거나 추첨결과가 잘못되었거나) 새로고침을 하면 초기화되어도 됩니다.
 5. 디자인은 하지 않아도 됩니다. 
 6. **중복된 당첨자는 나오지 않아야 합니다**
+
+### 샘플 데이터
+[email cvs (500건)](https://drive.google.com/file/d/0BzDCsfZVlX8kUzlVRmRVdVdvS1k/view?usp=sharing)
+데이터 출처 : https://www.briandunning.com/sample-data/
