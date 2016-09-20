@@ -30,4 +30,5 @@
 
 ### 샘플 데이터
 [email cvs (500건)](https://drive.google.com/file/d/0BzDCsfZVlX8kUzlVRmRVdVdvS1k/view?usp=sharing)
-데이터 출처 : https://www.briandunning.com/sample-data/
+
+- 데이터 출처 : [briandunning.com](https://www.briandunning.com/sample-data/)
