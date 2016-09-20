@@ -29,7 +29,7 @@
 6. **중복된 당첨자는 나오지 않아야 합니다**
 
 ### 샘플 데이터
-[email cvs (500건)](https://drive.google.com/file/d/0BzDCsfZVlX8kUzlVRmRVdVdvS1k/view?usp=sharing)
+[email cvs (500건)](https://slack-files.com/T024R44D2-F2DGVSA0K-ba52345dae)
 
 - 데이터 출처 : [briandunning.com](https://www.briandunning.com/sample-data/)
 
