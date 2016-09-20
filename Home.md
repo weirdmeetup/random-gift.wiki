@@ -32,3 +32,6 @@
 [email cvs (500건)](https://drive.google.com/file/d/0BzDCsfZVlX8kUzlVRmRVdVdvS1k/view?usp=sharing)
 
 - 데이터 출처 : [briandunning.com](https://www.briandunning.com/sample-data/)
+
+
+# 응모 마감기한 : ~10/2 Sun. 23:59
